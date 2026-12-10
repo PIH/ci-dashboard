@@ -61,7 +61,7 @@ jobs:
             {"group":"ETL Pipelines","repo":"imb-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
             {"group":"ETL Pipelines","repo":"liberia-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
             {"group":"ETL Pipelines","repo":"sl-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
-            {"group":"ETL Pipelines","repo":"zl-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"}
+            {"group":"ETL Pipelines","repo":"zl-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"}
           ]'
 
           # the jobs shown and alerted on: everything but the notify-* bookkeeping jobs.
