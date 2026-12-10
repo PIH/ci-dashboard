@@ -45,7 +45,7 @@ jobs:
           repos='[
             {"group":"Modules","repo":"openmrs-module-pihapps","workflow":"deploy.yml","label":"Deploy"},
             {"group":"Modules","repo":"openmrs-module-pihcore","workflow":"deploy.yml","label":"Deploy"},
-            {"group":"Modules","repo":"openmrs-frontend-pihemr","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
+            {"group":"Modules","repo":"openmrs-frontend-pihemr","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
             {"group":"Modules","repo":"openhim-advapacs-mediator","workflow":"build-and-deploy.yml","label":"Build and deploy"},
 
             {"group":"EMR Distributions","repo":"pihemr","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
@@ -56,11 +56,11 @@ jobs:
             {"group":"EMR Distributions","repo":"zl-emr","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
             {"group":"EMR Distributions","repo":"pihmalawi-emr","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
 
-            {"group":"ETL Pipelines","repo":"apzu-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
-            {"group":"ETL Pipelines","repo":"ces-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
-            {"group":"ETL Pipelines","repo":"imb-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
-            {"group":"ETL Pipelines","repo":"liberia-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
-            {"group":"ETL Pipelines","repo":"sl-etl","workflow":"build-and-deploy-to-sonatype.yml","label":"Build and deploy"},
+            {"group":"ETL Pipelines","repo":"apzu-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
+            {"group":"ETL Pipelines","repo":"ces-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
+            {"group":"ETL Pipelines","repo":"imb-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
+            {"group":"ETL Pipelines","repo":"liberia-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
+            {"group":"ETL Pipelines","repo":"sl-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"},
             {"group":"ETL Pipelines","repo":"zl-etl","workflow":"build-and-deploy-to-openmrs-jfrog.yml","label":"Build and deploy"}
           ]'
 
