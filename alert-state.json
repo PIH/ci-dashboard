@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "jobs": {
+    "openmrs-module-pihapps|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 162028709892
+    },
+    "openmrs-module-pihapps|main|trigger-pihcore-build": {
+      "result": "success",
+      "job_id": 162029483406
+    },
+    "openmrs-module-pihcore|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 162747586004
+    },
+    "openmrs-module-pihcore|master|trigger-pihemr-build": {
+      "result": "success",
+      "job_id": 162754461942
+    },
+    "openmrs-frontend-pihemr|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164648846793
+    },
+    "openmrs-frontend-pihemr|main|trigger-pihemr-build": {
+      "result": "success",
+      "job_id": 164649756052
+    },
+    "openhim-advapacs-mediator|main|build-and-publish": {
+      "result": "success",
+      "job_id": 135125239361
+    },
+    "openhim-advapacs-mediator|main|scan / Trivy scan": {
+      "result": "success",
+      "job_id": 135125599220
+    },
+    "openhim-advapacs-mediator|main|deploy-to-kol-ci / deploy": {
+      "result": "success",
+      "job_id": 135125760431
+    },
+    "pihemr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164649813314
+    },
+    "pihemr|master|trigger-downstream-builds": {
+      "result": "success",
+      "job_id": 164650859039
+    },
+    "ces-emr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164650914791
+    },
+    "ces-emr|master|smoke-tests / ces-ci / smoke-test": {
+      "result": "success",
+      "job_id": 152146251999
+    },
+    "ces-emr|master|deploy-to-app-cluster / deploy": {
+      "result": "success",
+      "job_id": 164652313606
+    },
+    "lesotho-emr|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164650924170
+    },
+    "lesotho-emr|main|scan / Trivy scan": {
+      "result": "success",
+      "job_id": 164652124716
+    },
+    "lesotho-emr|main|deploy / deploy": {
+      "result": "success",
+      "job_id": 164652173492
+    },
+    "pihliberia-emr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164650912894
+    },
+    "pihliberia-emr|master|smoke-tests / jjd-ci / smoke-test": {
+      "result": "success",
+      "job_id": 152146488413
+    },
+    "pihliberia-emr|master|deploy-to-jjd-ci / deploy": {
+      "result": "success",
+      "job_id": 164652453754
+    },
+    "pihsl-emr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164650919303
+    },
+    "pihsl-emr|master|smoke-tests / kgh-ci / smoke-test": {
+      "result": "success",
+      "job_id": 152146514939
+    },
+    "pihsl-emr|master|deploy-to-wellbody-ci / deploy": {
+      "result": "success",
+      "job_id": 164652212373
+    },
+    "pihsl-emr|master|deploy-to-kgh-ci / deploy": {
+      "result": "success",
+      "job_id": 164652212001
+    },
+    "zl-emr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 164650921354
+    },
+    "zl-emr|master|smoke-tests / zl-ci / smoke-test": {
+      "result": "success",
+      "job_id": 152146630455
+    },
+    "zl-emr|master|deploy-to-zl-ci / deploy": {
+      "result": "success",
+      "job_id": 164652583123
+    },
+    "zl-emr|master|deploy-to-app-cluster / deploy": {
+      "result": "success",
+      "job_id": 164652550998
+    },
+    "zl-emr|master|deploy-to-hiv-ci / deploy": {
+      "result": "success",
+      "job_id": 164652657707
+    },
+    "pihmalawi-emr|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 152197457307
+    },
+    "pihmalawi-emr|master|e2e-tests / e2e": {
+      "result": "success",
+      "job_id": 149665486829
+    },
+    "pihmalawi-emr|master|deploy-to-nenoci / deploy": {
+      "result": "success",
+      "job_id": 152200253295
+    },
+    "apzu-etl|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 151906995035
+    },
+    "ces-etl|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 156469711592
+    },
+    "ces-etl|master|deploy-to-ces-ci / run-petl": {
+      "result": "success",
+      "job_id": 156470285766
+    },
+    "imb-etl|master|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 151893691354
+    },
+    "liberia-etl|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 156469735999
+    },
+    "liberia-etl|main|deploy-to-jjd-ci / run-petl": {
+      "result": "success",
+      "job_id": 156470277379
+    },
+    "sl-etl|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 156469688140
+    },
+    "sl-etl|main|deploy-to-kgh-ci / run-petl": {
+      "result": "success",
+      "job_id": 156470249711
+    },
+    "zl-etl|main|build-and-publish / Build and Publish": {
+      "result": "success",
+      "job_id": 157742577942
+    },
+    "zl-etl|main|deploy-to-hiv-ci / run-petl": {
+      "result": "success",
+      "job_id": 157743781246
+    },
+    "zl-etl|main|deploy-to-zl-ci / deploy": {
+      "result": "success",
+      "job_id": 157743778815
+    },
+    "ces-emr|master|e2e-tests / ces-ci / e2e-test": {
+      "result": "failure",
+      "job_id": 150340310453
+    },
+    "pihliberia-emr|master|e2e-tests / jjd-ci / e2e-test": {
+      "result": "failure",
+      "job_id": 150340666058
+    },
+    "pihsl-emr|master|e2e-tests / kgh-ci / e2e-test": {
+      "result": "failure",
+      "job_id": 150340431313
+    },
+    "zl-emr|master|e2e-tests / zl-ci / e2e-test": {
+      "result": "failure",
+      "job_id": 150341111660
+    },
+    "pihmalawi-emr|master|e2e-tests / e2e (8.4)": {
+      "result": "success",
+      "job_id": 152200199324
+    },
+    "pihliberia-emr|master|smoke-tests / jjd-ci (8.4) / smoke-test": {
+      "result": "success",
+      "job_id": 164652309772
+    },
+    "pihsl-emr|master|smoke-tests / kgh-ci (8.4) / smoke-test": {
+      "result": "success",
+      "job_id": 164652174293
+    },
+    "pihsl-emr|master|smoke-tests / kgh-ci (5.6) / smoke-test": {
+      "result": "success",
+      "job_id": 164652174557
+    },
+    "ces-emr|master|smoke-tests / ces-ci (8.4) / smoke-test": {
+      "result": "success",
+      "job_id": 164652260397
+    },
+    "ces-emr|master|smoke-tests / ces-ci (5.6) / smoke-test": {
+      "result": "success",
+      "job_id": 164652260384
+    },
+    "pihliberia-emr|master|smoke-tests / jjd-ci (5.6) / smoke-test": {
+      "result": "success",
+      "job_id": 164652309677
+    },
+    "zl-emr|master|smoke-tests / zl-ci (8.4) / smoke-test": {
+      "result": "failure",
+      "job_id": 164652503579
+    },
+    "zl-emr|master|smoke-tests / zl-ci (5.6) / smoke-test": {
+      "result": "failure",
+      "job_id": 164652503491
+    },
+    "pihmalawi-emr|master|e2e-tests / e2e (5.6)": {
+      "result": "success",
+      "job_id": 152200199380
+    }
+  },
+  "stuck": {}
+}

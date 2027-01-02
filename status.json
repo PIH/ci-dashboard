@@ -1,0 +1,627 @@
+{
+  "generated_at": "2027-01-02T09:30:27Z",
+  "triggered_by": null,
+  "repos": [
+    {
+      "group": "Modules",
+      "repo": "openmrs-module-pihapps",
+      "workflow_label": "Deploy",
+      "run_number": 168,
+      "html_url": "https://github.com/PIH/openmrs-module-pihapps/actions/runs/52383191337",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-28T20:52:14Z",
+          "completed_at": "2026-12-28T20:53:18Z",
+          "html_url": "https://github.com/PIH/openmrs-module-pihapps/actions/runs/52383191337/job/162028709892",
+          "disabled": false
+        },
+        {
+          "name": "trigger-pihcore-build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-28T20:53:37Z",
+          "completed_at": "2026-12-28T20:53:41Z",
+          "html_url": "https://github.com/PIH/openmrs-module-pihapps/actions/runs/52383191337/job/162029483406",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "Modules",
+      "repo": "openmrs-module-pihcore",
+      "workflow_label": "Deploy",
+      "run_number": 1899,
+      "html_url": "https://github.com/PIH/openmrs-module-pihcore/actions/runs/52595479078",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-29T19:22:02Z",
+          "completed_at": "2026-12-29T19:32:59Z",
+          "html_url": "https://github.com/PIH/openmrs-module-pihcore/actions/runs/52595479078/job/162747586004",
+          "disabled": false
+        },
+        {
+          "name": "trigger-pihemr-build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-29T19:33:18Z",
+          "completed_at": "2026-12-29T19:33:21Z",
+          "html_url": "https://github.com/PIH/openmrs-module-pihcore/actions/runs/52595479078/job/162754461942",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "Modules",
+      "repo": "openmrs-frontend-pihemr",
+      "workflow_label": "Build and deploy",
+      "run_number": 18,
+      "html_url": "https://github.com/PIH/openmrs-frontend-pihemr/actions/runs/53169713139",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T16:59:27Z",
+          "completed_at": "2027-01-01T17:01:20Z",
+          "html_url": "https://github.com/PIH/openmrs-frontend-pihemr/actions/runs/53169713139/job/164648846793",
+          "disabled": false
+        },
+        {
+          "name": "trigger-pihemr-build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:01:44Z",
+          "completed_at": "2027-01-01T17:01:49Z",
+          "html_url": "https://github.com/PIH/openmrs-frontend-pihemr/actions/runs/53169713139/job/164649756052",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "Modules",
+      "repo": "openhim-advapacs-mediator",
+      "workflow_label": "Build and deploy",
+      "run_number": 27,
+      "html_url": "https://github.com/PIH/openhim-advapacs-mediator/actions/runs/44395810711",
+      "jobs": [
+        {
+          "name": "build-and-publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-18T20:53:56Z",
+          "completed_at": "2026-11-18T20:54:28Z",
+          "html_url": "https://github.com/PIH/openhim-advapacs-mediator/actions/runs/44395810711/job/135125239361",
+          "disabled": false
+        },
+        {
+          "name": "scan / Trivy scan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-18T20:54:31Z",
+          "completed_at": "2026-11-18T20:55:06Z",
+          "html_url": "https://github.com/PIH/openhim-advapacs-mediator/actions/runs/44395810711/job/135125599220",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-kol-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-18T20:54:46Z",
+          "completed_at": "2026-11-18T20:55:21Z",
+          "html_url": "https://github.com/PIH/openhim-advapacs-mediator/actions/runs/44395810711/job/135125760431",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "pihemr",
+      "workflow_label": "Build and deploy",
+      "run_number": 447,
+      "html_url": "https://github.com/PIH/pihemr/actions/runs/53170035000",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:02:11Z",
+          "completed_at": "2027-01-01T17:04:26Z",
+          "html_url": "https://github.com/PIH/pihemr/actions/runs/53170035000/job/164649813314",
+          "disabled": false
+        },
+        {
+          "name": "trigger-downstream-builds",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:35Z",
+          "completed_at": "2027-01-01T17:04:40Z",
+          "html_url": "https://github.com/PIH/pihemr/actions/runs/53170035000/job/164650859039",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "ces-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 462,
+      "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:44Z",
+          "completed_at": "2027-01-01T17:07:58Z",
+          "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803/job/164650914791",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / ces-ci (5.6) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:08Z",
+          "completed_at": "2027-01-01T17:12:39Z",
+          "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803/job/164652260384",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / ces-ci (8.4) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:08Z",
+          "completed_at": "2027-01-01T17:13:06Z",
+          "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803/job/164652260397",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-01T17:08:06Z",
+          "completed_at": "2027-01-01T17:08:05Z",
+          "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803/job/164652262354",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-app-cluster / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:09:15Z",
+          "completed_at": "2027-01-01T17:09:57Z",
+          "html_url": "https://github.com/PIH/ces-emr/actions/runs/53170378803/job/164652313606",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "lesotho-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 499,
+      "html_url": "https://github.com/PIH/lesotho-emr/actions/runs/53170382030",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:45Z",
+          "completed_at": "2027-01-01T17:07:38Z",
+          "html_url": "https://github.com/PIH/lesotho-emr/actions/runs/53170382030/job/164650924170",
+          "disabled": false
+        },
+        {
+          "name": "scan / Trivy scan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:07:47Z",
+          "completed_at": "2027-01-01T17:08:45Z",
+          "html_url": "https://github.com/PIH/lesotho-emr/actions/runs/53170382030/job/164652124716",
+          "disabled": false
+        },
+        {
+          "name": "deploy / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:07:54Z",
+          "completed_at": "2027-01-01T17:08:32Z",
+          "html_url": "https://github.com/PIH/lesotho-emr/actions/runs/53170382030/job/164652173492",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "pihliberia-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 483,
+      "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:59Z",
+          "completed_at": "2027-01-01T17:08:06Z",
+          "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587/job/164650912894",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / jjd-ci (5.6) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:15Z",
+          "completed_at": "2027-01-01T17:13:22Z",
+          "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587/job/164652309677",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / jjd-ci (8.4) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:15Z",
+          "completed_at": "2027-01-01T17:13:55Z",
+          "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587/job/164652309772",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-01T17:08:13Z",
+          "completed_at": "2027-01-01T17:08:13Z",
+          "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587/job/164652311163",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-jjd-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:10:35Z",
+          "completed_at": "2027-01-01T17:11:12Z",
+          "html_url": "https://github.com/PIH/pihliberia-emr/actions/runs/53170378587/job/164652453754",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "pihsl-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 555,
+      "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:44Z",
+          "completed_at": "2027-01-01T17:07:43Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164650919303",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / kgh-ci (8.4) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:07:55Z",
+          "completed_at": "2027-01-01T17:13:47Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164652174293",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / kgh-ci (5.6) / smoke-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:07:55Z",
+          "completed_at": "2027-01-01T17:14:02Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164652174557",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-01T17:07:53Z",
+          "completed_at": "2027-01-01T17:07:52Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164652176095",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-kgh-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:33Z",
+          "completed_at": "2027-01-01T17:09:14Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164652212001",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-wellbody-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:11:13Z",
+          "completed_at": "2027-01-01T17:11:31Z",
+          "html_url": "https://github.com/PIH/pihsl-emr/actions/runs/53170380367/job/164652212373",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "zl-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 554,
+      "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:04:44Z",
+          "completed_at": "2027-01-01T17:08:35Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164650921354",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / zl-ci (5.6) / smoke-test",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-01T17:08:44Z",
+          "completed_at": "2027-01-01T17:32:15Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652503491",
+          "disabled": false
+        },
+        {
+          "name": "smoke-tests / zl-ci (8.4) / smoke-test",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2027-01-01T17:09:00Z",
+          "completed_at": "2027-01-01T17:31:45Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652503579",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2027-01-01T17:08:42Z",
+          "completed_at": "2027-01-01T17:08:42Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652504557",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-app-cluster / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:09:58Z",
+          "completed_at": "2027-01-01T17:10:34Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652550998",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-zl-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:08:55Z",
+          "completed_at": "2027-01-01T17:12:36Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652583123",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-hiv-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2027-01-01T17:11:33Z",
+          "completed_at": "2027-01-01T17:11:54Z",
+          "html_url": "https://github.com/PIH/zl-emr/actions/runs/53170381198/job/164652657707",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "EMR Distributions",
+      "repo": "pihmalawi-emr",
+      "workflow_label": "Build and deploy",
+      "run_number": 108,
+      "html_url": "https://github.com/PIH/pihmalawi-emr/actions/runs/49443162484",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-15T02:01:00Z",
+          "completed_at": "2026-12-15T02:06:29Z",
+          "html_url": "https://github.com/PIH/pihmalawi-emr/actions/runs/49443162484/job/152197457307",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests / e2e (8.4)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-15T02:06:41Z",
+          "completed_at": "2026-12-15T02:25:09Z",
+          "html_url": "https://github.com/PIH/pihmalawi-emr/actions/runs/49443162484/job/152200199324",
+          "disabled": false
+        },
+        {
+          "name": "e2e-tests / e2e (5.6)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-15T02:06:41Z",
+          "completed_at": "2026-12-15T02:21:46Z",
+          "html_url": "https://github.com/PIH/pihmalawi-emr/actions/runs/49443162484/job/152200199380",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-nenoci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-15T02:06:46Z",
+          "completed_at": "2026-12-15T02:08:58Z",
+          "html_url": "https://github.com/PIH/pihmalawi-emr/actions/runs/49443162484/job/152200253295",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "apzu-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 3,
+      "html_url": "https://github.com/PIH/apzu-etl/actions/runs/49360783113",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-14T18:29:29Z",
+          "completed_at": "2026-12-14T18:30:23Z",
+          "html_url": "https://github.com/PIH/apzu-etl/actions/runs/49360783113/job/151906995035",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "ces-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 6,
+      "html_url": "https://github.com/PIH/ces-etl/actions/runs/50707326029",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:25:21Z",
+          "completed_at": "2026-12-21T01:26:04Z",
+          "html_url": "https://github.com/PIH/ces-etl/actions/runs/50707326029/job/156469711592",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-ces-ci / run-petl",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:30:57Z",
+          "completed_at": "2026-12-21T01:31:44Z",
+          "html_url": "https://github.com/PIH/ces-etl/actions/runs/50707326029/job/156470285766",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "imb-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 3,
+      "html_url": "https://github.com/PIH/imb-etl/actions/runs/49357070447",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-14T18:11:33Z",
+          "completed_at": "2026-12-14T18:12:03Z",
+          "html_url": "https://github.com/PIH/imb-etl/actions/runs/49357070447/job/151893691354",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "liberia-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 8,
+      "html_url": "https://github.com/PIH/liberia-etl/actions/runs/50707334215",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:25:23Z",
+          "completed_at": "2026-12-21T01:26:10Z",
+          "html_url": "https://github.com/PIH/liberia-etl/actions/runs/50707334215/job/156469735999",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-jjd-ci / run-petl",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:28:10Z",
+          "completed_at": "2026-12-21T01:28:54Z",
+          "html_url": "https://github.com/PIH/liberia-etl/actions/runs/50707334215/job/156470277379",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "sl-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 5,
+      "html_url": "https://github.com/PIH/sl-etl/actions/runs/50707318734",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:25:06Z",
+          "completed_at": "2026-12-21T01:26:03Z",
+          "html_url": "https://github.com/PIH/sl-etl/actions/runs/50707318734/job/156469688140",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-kgh-ci / run-petl",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-21T01:28:55Z",
+          "completed_at": "2026-12-21T01:30:56Z",
+          "html_url": "https://github.com/PIH/sl-etl/actions/runs/50707318734/job/156470249711",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "group": "ETL Pipelines",
+      "repo": "zl-etl",
+      "workflow_label": "Build and deploy",
+      "run_number": 6,
+      "html_url": "https://github.com/PIH/zl-etl/actions/runs/51085798891",
+      "jobs": [
+        {
+          "name": "build-and-publish / Build and Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-22T14:43:45Z",
+          "completed_at": "2026-12-22T14:44:44Z",
+          "html_url": "https://github.com/PIH/zl-etl/actions/runs/51085798891/job/157742577942",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-zl-ci / deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-22T14:45:16Z",
+          "completed_at": "2026-12-22T14:49:27Z",
+          "html_url": "https://github.com/PIH/zl-etl/actions/runs/51085798891/job/157743778815",
+          "disabled": false
+        },
+        {
+          "name": "deploy-to-hiv-ci / run-petl",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-22T14:45:12Z",
+          "completed_at": "2026-12-22T14:47:02Z",
+          "html_url": "https://github.com/PIH/zl-etl/actions/runs/51085798891/job/157743781246",
+          "disabled": false
+        }
+      ]
+    }
+  ]
+}
